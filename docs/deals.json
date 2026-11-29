@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-11-28T14:23:03.366848+09:00",
+  "updated_at": "2026-11-29T13:25:47.178811+09:00",
   "deals": [
+    {
+      "title": "【楽天スーパーSALE】日本(*1)・世界(*2)ともにNo.1の光美容器ブランド「Ulike」 人気のIPL光美容器が、クーポン利用で最大40％OFF！ 一年頑張った自分に、ご褒美セルフケアを。 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjejdBZGZuLUJ0dS00WVJaZFd4eUpCalRkY1NLVHNBWWJ2WkJaS2d1eC1oTUVMSldHb2ttdjk0a1J5ejl1S2puYTJUcjczeGxQOHByS1ZGSHNCdUdGOVRWUER3bzBJUjJGekE?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-11-29T13:25:47.178811+09:00"
+    },
+    {
+      "title": "【速報中】ブラックフライデー旅行セール2026まとめ！予約サイト・航空券・ホテル・ツアーの割引情報満載 - トラベラーズナビ",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pNFhZSE5QQXdPUndHLU1JLTJ5MlJTalNVTGFtaWdPTUUyV0JITUdhczlIQzR3SDFkTDlUQzY1V2dMNnhzQmpNRGl1Q21XWFJOUzM2YXV1N0k?oc=5",
+      "source": "LCCセール ニュース監視",
+      "category": "旅行",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-11-29T13:25:47.178811+09:00"
+    },
+    {
+      "title": "楽天トラベルの九州ふっこう応援割、11月27日予約再開！クーポン・セール併用割引まとめ - トラベラーズナビ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rX05wWTlXZnNvTVFpYTFXZzdyTENUUEFCVnhMQU9lT2V4bWlhWlB6djh5MjNQcGg2VlFESnN4Y2pHRm1IbWVhXzZ0ZmtHUjEzTEQ4NVBUYkpyUFQxSkJTOUtsRllNZw?oc=5",
+      "source": "楽天トラベル/じゃらん セール ニュース監視",
+      "category": "旅行",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-11-29T13:25:47.178811+09:00"
+    },
     {
       "title": "楽天スーパーSALEが12月4日より開催！ ポイントは最大47.5倍 クーポンの配布も実施 - GAME Watch",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpSEpKRWVBVkZPMkNTQXZXWFdWN184MXFjZE9rWk5NTXFQVk1zMmdPT2UycXNSTERIVXRpeWc1N2hUdXNucWNHVzU0enhjcWdUbmNld2pETG9jLWczT0lrNTB2aEFUdw?oc=5",
@@ -873,33 +900,6 @@
       "discount_percent": 35.0,
       "price": null,
       "detected_at": "2026-10-16T11:04:19.173610+09:00"
-    },
-    {
-      "title": "Intel CPU搭載NASやThunderbolt 5接続SSDケースなどTERRAMASTER製品が最大35%オフ！Amazonプライム感謝祭(35%割引)",
-      "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2147838.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 35.0,
-      "price": null,
-      "detected_at": "2026-10-16T11:04:19.173610+09:00"
-    },
-    {
-      "title": "タンデムRGB搭載ゲーミングモニターが40% OFF。プライム感謝祭でLG製品セール(40%割引)",
-      "url": "https://av.watch.impress.co.jp/docs/news/2148340.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 40.0,
-      "price": null,
-      "detected_at": "2026-10-16T11:04:19.173610+09:00"
-    },
-    {
-      "title": "FIRME、楽天スーパーSALEにあわせ最大50％OFFクーポンを配布へ - Dellows News",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5IN0RjN0VmOFppMUdQaW1BTDVoX3kzWnlCQ1h2NTV6THhzTTJHYVJzR2IyMHExQmNtTjJsY05RdWFTWTZLaVE?oc=5",
-      "source": "楽天スーパーSALE ニュース監視",
-      "category": "セール速報",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-15T11:13:23.862210+09:00"
     }
   ]
 }
