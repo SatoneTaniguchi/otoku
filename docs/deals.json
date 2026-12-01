@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-11-30T13:56:43.849552+09:00",
+  "updated_at": "2026-12-01T21:50:09.920700+09:00",
   "deals": [
+    {
+      "title": "【今週末のキャンペーン情報3選】不二家チョコケーキ半額、吉野家の牛焼肉129円引き、ニトリ10％引き - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mTFRzWUpFVEVzbkdnWUQ5YWREd3h0anE1TDJHODhuZlR4d3BJRGZ1WlBKMTA1ejdlTWo2ZDRkZ2dkODRzc3JYWDVBT19POGQtOVpHRXhfX1JObHpMTnlRWWpn?oc=5",
+      "source": "ニトリ セール ニュース監視",
+      "category": "生活雑貨・家具",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-01T21:50:09.920700+09:00"
+    },
+    {
+      "title": "楽天スーパーSALEに先がけ、HAPPYJOINTは12月1日10時から「クリスマスSALE」開催。415点が最大70％OFF！ - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oWnBvM2tSY0VXM2c5UVJwcmlEMXdMS3c2ZnF4aHlYLTlkZjRNdlZFSmRyZ3FEYVBZVmZnZGhHXzZFQ0MtZlktQXczRkV3SklfM0N4Ymx3R3lRUFJNLXV0SEJ4ZXk5LVYzNTI3cWVja0ZkQQ?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-01T21:50:09.920700+09:00"
+    },
+    {
+      "title": "【本セール開催中！】Amazonブラックフライデー2026 おすすめ目玉商品226選＆攻略法 - WIRED.jp",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1STEIwWmFHTzBfRVFpT1YtQ0lQUzE3NG1ncV9ZWWFBZmluY0Z0LVJqakliUG1KaV9ZbVllV2FfU3h3bjhSdndoaDQ5TFM4MXVZRkJzX0FMVEpjUUJyNGN4NTB5cTRlLWhiSzVyLUR4blQ?oc=5",
+      "source": "Amazon プライムセール ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-01T21:50:09.920700+09:00"
+    },
+    {
+      "title": "モバイルバッテリーの出火対策に役立つ「難燃性」ポーチがセール中、Amazonプライムデー【今日のAmazonセール】 - こどもとIT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15YXNjU0FSVElXUGxoeTlhcXpMR0ZETHU4V1EwT3QyaWZTcGFNRUdET3pTWUpvb3RwSy1JSFZFYUNvVXVvbGh2b0VDVXZudl9ORmZCS1YxVGtmejJEdHVlcE9QWm50aVEzS3J4WnNTWEdjM3M5Wk1V?oc=5",
+      "source": "Amazon プライムセール ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-01T21:50:09.920700+09:00"
+    },
+    {
+      "title": "Shokzイヤカフ「OpenDots ONE」が45% OFF。Amazonブラックフライデー日替わり目玉商品(45%割引)",
+      "url": "https://av.watch.impress.co.jp/docs/news/todayssales/2160924.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 45.0,
+      "price": null,
+      "detected_at": "2026-12-01T21:50:09.920700+09:00"
+    },
+    {
+      "title": "画面付き簡易水冷クーラーなどTRYXのPCパーツが最大28%オフ！Amazonブラックフライデー(28%割引)",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2160632.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 28.0,
+      "price": null,
+      "detected_at": "2026-12-01T21:50:09.920700+09:00"
+    },
+    {
+      "title": "Marshallヘッドフォン「MAJOR V」26% OFFの16980円。Bluetoothスピーカーも低価格。Amazonブラックフライデー(26%割引)",
+      "url": "https://av.watch.impress.co.jp/docs/news/2160487.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 26.0,
+      "price": null,
+      "detected_at": "2026-12-01T21:50:09.920700+09:00"
+    },
+    {
+      "title": "NTTのコア技術投入、耳をふさがないヘッドフォン「耳スピ nwm ONE」が20% OFF。Amazonブラックフライデー(20%割引)",
+      "url": "https://av.watch.impress.co.jp/docs/news/2160488.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 20.0,
+      "price": null,
+      "detected_at": "2026-12-01T21:50:09.920700+09:00"
+    },
     {
       "title": "PS5、PS4のインディータイトルが最大80%OFF！ 「8番出口」「ヴァンサバ」「溶鉄のマルフーシャ」など名作がずらり(80%割引)",
       "url": "https://game.watch.impress.co.jp/docs/news/2160389.html",
@@ -828,78 +900,6 @@
       "discount_percent": 30.0,
       "price": null,
       "detected_at": "2026-10-22T11:18:15.134604+09:00"
-    },
-    {
-      "title": "楽天トラベル「スペシャルクーポンWEEK」宿泊最大30％OFFや楽パック・レンタカー・遊び体験がお得 - トラベラーズナビ",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oZkJwR2xqS0RJOEFhU2tBa0hTU2tXeGZwQTVmZkhCY3NfV3ZRYVp2X0pfOVRRdjJtN1FHWDI5NHdxZENiLUJFbzNNNUZSckVWNVBYeGJ2SGJCM04tVk9qTw?oc=5",
-      "source": "楽天トラベル/じゃらん セール ニュース監視",
-      "category": "旅行",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-22T11:18:15.134604+09:00"
-    },
-    {
-      "title": "九州ふっこう応援割キャンセル分クーポンで予約する方法！3時間で3件予約できた実体験 - トラベラーズナビ",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11dnRISm01YnFnU25iYi1RY2FfOEJlbE9qNXlZZThVdllrbUlMZ0padXVRdVc0R3VTaHRkZ1dIczdBbEFQY1dybWRIbnVrQ19kOXptN2NxSTJVSnBxR0F3?oc=5",
-      "source": "楽天トラベル/じゃらん セール ニュース監視",
-      "category": "旅行",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-22T11:18:15.134604+09:00"
-    },
-    {
-      "title": "「すでにリストアップしてますよ」無印良品週間が23日から開催 メンバー対象10%オフに期待の声、公式おすすめ商品も - オリコンニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIUTNyWU9wMWthaGNyYkkzQ2l5TE80NmxOZ0RwaFQwQWxQem5mSjJ3QjZfU3puZEI0QW1uaUZQeVRYeVRyWWIxbTBIVE9jWHdtdGVQWGl3?oc=5",
-      "source": "無印良品週間 ニュース監視",
-      "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-21T11:23:16.578692+09:00"
-    },
-    {
-      "title": "自分だけ見える大画面、レノボ「Legion Glasses Gen 2」が30%オフ(30%割引)",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2149832.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 30.0,
-      "price": null,
-      "detected_at": "2026-10-21T11:23:16.578692+09:00"
-    },
-    {
-      "title": "全品10％オフ「無印良品週間」2026秋の開催決定！ スタッフが買ってよかった商品リスト公開 10月23日から - トラベル Watch",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43bEdDMFJLQS1IX0RzTTl0YTRTcTJTcGl5cXdFRkRiRTJZQnhEUG5ESlY5ZXVheW42cXQtQ3loY1RHUkktNGJHa1BfTk83WHI0R1hVMThodVk2WlFVdWN6bHp4OTY3WlFE?oc=5",
-      "source": "無印良品週間 ニュース監視",
-      "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-20T11:29:20.018481+09:00"
-    },
-    {
-      "title": "全品10%OFFの「無印良品週間」が10月23日〜11月3日の期間開催！ネットストアでも - 明石じゃーなる",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUaE9MbnpLWkR1LVY4ajhVMC11Vm94SFQ5VEVmQUk2T0d1M0FJZkFQV1BiUVdVeE9mT3ZPMHVFVDlSZzNjYjlnUWp1NEZPUUZGMDhNdFgydkd5TkI0cHc?oc=5",
-      "source": "無印良品週間 ニュース監視",
-      "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-20T11:29:20.018481+09:00"
-    },
-    {
-      "title": "おトク満塁で目指せ！日本一！横浜DeNAベイスターズ全力応援セール開催中！ - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04QXVveGZvTDV4UjhObHc1c05SUmdFdUVOczVWU2Q3QWQ2Vm51OHd1OWFQQXdaU2ZKTUU2NFh6LWtLYlVfNzFPbzRXZkk1dmlJMDExT2pmRFVDOC10X3haT293NG10QTloR2c?oc=5",
-      "source": "ノジマ セール ニュース監視",
-      "category": "家電・通販",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-18T10:57:53.142460+09:00"
-    },
-    {
-      "title": "WDのNAS向けHDDやオリジナルDDR5メモリなどCFD販売製品が最大39%オフ！Amazonプライム感謝祭(39%割引)",
-      "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2148804.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 39.0,
-      "price": null,
-      "detected_at": "2026-10-17T10:58:33.383997+09:00"
     }
   ]
 }
