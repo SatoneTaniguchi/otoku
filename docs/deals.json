@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-01T21:50:09.920700+09:00",
+  "updated_at": "2026-12-03T04:00:00.325208+09:00",
   "deals": [
+    {
+      "title": "年末のお買い物をもっとお得に！楽天公式SOPPY店舗、楽天スーパーSALEで人気家電・カメラなどを最大70％OFFで販売 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JWWdpdHBwSWFfcjBKcXVQZmhZaUVvRERwd2xVNEw5WDR2ak5FVDlqSWhuZVNsQ1hoaWJYY2N1amNzcWNrcDIxMlVxZ1hpWkRKam9pUDdNRThuQlNsVkUxbXB1bmQ3Wmo5?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-03T04:00:00.325208+09:00"
+    },
+    {
+      "title": "楽天スーパーセール2026年12月はいつ？セール日程・開催情報 - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbFBwMVhBSU5IT0VlSXcxWjBCclJDSG9aaV9MYlNBaW9VeDBLMGFtZ0psZjNJN3piRG80X3J2Ym8zM084c0E2Z1E4cTJJVllJWkhuYUdXUTJzcDVXcU5wUGZFaDJHZ2ZWMVZ2N0QzdjROeUJmYzNIbkNldV96RFYwYjA2S2RlVnlRM05OR05nZGxLVjdEclNXQTBLcF8tdlNqNEpsVG5TMm9KenU0YVdDeGI0eEo1b3NWOFI1SG4xTVFzUTdiMXFIVGpzYlU?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-03T04:00:00.325208+09:00"
+    },
+    {
+      "title": "「龍が如く 極＆龍が如く 極２セットパック」が30%オフに。セガ「12月オススメセール」開催中(30%割引)",
+      "url": "https://game.watch.impress.co.jp/docs/news/2161184.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 30.0,
+      "price": null,
+      "detected_at": "2026-12-03T04:00:00.325208+09:00"
+    },
+    {
+      "title": "ピーチ、国内・海外ブラックフライデーセール。成田～新千歳4000円から、成田～ソウルは5000円から（トラベル Watch） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIc19tel8xd2lqSWtGRmFMaWhYdFpLb2FnM3l1V1hBem1IZm9XM1puUDZZNk1wUjR0RHpNek0zYTRIVE1pbmtIbDhqVlBMaEtJSFJnZzhlSHUxbkJ0dzJJYnZqSkJtWEJoeFR3YUROSGxVbktWYXRaMFM3V0xjVTg?oc=5",
+      "source": "LCCセール ニュース監視",
+      "category": "旅行",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-03T04:00:00.325208+09:00"
+    },
+    {
+      "title": "五島市の宿泊最大半額「GOTO五島宿泊割引キャンペーン」楽天トラベル・じゃらんクーポン配布 - トラベラーズナビ",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JbGtid2tlVklPcWNBX0Q5Y05vVGVTR3RqMUprZ3VZeDc3azNmUlRxcmdrc0gxQ2UzeXdLTXZubGFTeG5Wd0lyeWlkbEZMVXRJcVRfZFQ4Z2puQQ?oc=5",
+      "source": "楽天トラベル/じゃらん セール ニュース監視",
+      "category": "旅行",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-03T04:00:00.325208+09:00"
+    },
+    {
+      "title": "【ドコモ回線の方限定！】ドコモ MAX／ドコモ ポイ活 MAX／ドコモ ポイ活 20／ahamo／eximo／ギガホならディズニープラスが最大3か月間割引に！さらに毎月dポイントがもらえる！​ - Disney Plus",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12bGFKQklHTHl0b2o4MjNaVHFoTk9haEhMbTFCMmlJaTFDSmR3d20zRGpkOXE0eGNDMTFnR2Y2TV9tQjJXQlVLcjhTWVdGWkRTTTlfLW5HOEhLSHBMeHRRcFZMVk1MeW5zWGY2Tg?oc=5",
+      "source": "テーマパーク割引 ニュース監視",
+      "category": "イベント・レジャー",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-03T04:00:00.325208+09:00"
+    },
     {
       "title": "【今週末のキャンペーン情報3選】不二家チョコケーキ半額、吉野家の牛焼肉129円引き、ニトリ10％引き - Infoseek",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mTFRzWUpFVEVzbkdnWUQ5YWREd3h0anE1TDJHODhuZlR4d3BJRGZ1WlBKMTA1ejdlTWo2ZDRkZ2dkODRzc3JYWDVBT19POGQtOVpHRXhfX1JObHpMTnlRWWpn?oc=5",
@@ -846,60 +900,6 @@
       "discount_percent": null,
       "price": null,
       "detected_at": "2026-10-23T11:23:50.752968+09:00"
-    },
-    {
-      "title": "【Amazon.com決算（2026年度第3四半期）】AWS加速で+15%も上げ幅を縮小、$2,200億投資とプライムデー前倒しの壁を越えられるか（Amazon.com） - ブルーモ証券",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IaklvV1VjcVNiV2k5MWdaalg2MlM4ZUEzQVJ0azFISDlaQk9HLW1Qdi1XQnVHTjVNcHBsQ0ZJX0NJZTNMQS1hYnM3Y3NqNTduS3pRMUlmU1B5NzBNUnJuR2s1VQ?oc=5",
-      "source": "Amazon プライムセール ニュース監視",
-      "category": "セール速報",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-23T11:23:50.752968+09:00"
-    },
-    {
-      "title": "USJ、子ども無料招待施策『ホリデー・キッズフリー・パス』キャンペーン一挙公開　フードが半額＆グッズが割引に【内容一覧】 - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWXBZZjEwbkdmVWkwU280ZVhjRzdFdU14U2s3eUR3TU9VMjlNbFhWaWNRaEo3UXExYjJuVWVMRU5Ba2FPem9BUnJYbElIYU9UeDRMZTJhUHVsT0VLSFR2Yi1fclJjN29oZk9Hd1lEQm1LY2djRElKdHhZc3dNMGZsbtIBhgFBVV95cUxOUTJEbVIweEJsNTlTc2FqdklmMTVtaDRfOTNHOVhBcklmM0xIeHpXYUg2VloxNFhnemVUSEt0WThUUkhVY0lMVDVvbmFXY2N1WHVHazA4X2JEWElYTlQ1ME1wWThSelVWd2lxWEhrVEoyQ2dKTEo2M3dlU0hUdXRKY3hqcGNUZw?oc=5",
-      "source": "テーマパーク割引 ニュース監視",
-      "category": "イベント・レジャー",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-23T11:23:50.752968+09:00"
-    },
-    {
-      "title": "【2025年】ブラックフライデーのiPhoneセール完全ガイド「iPhone 16eが1円！」「アマゾンでiPhone16が過去最安」 - セレクトラ",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95QkdIaDRDczc0bWJldGJkT0szZDJ3NDRCSkpQMGtTZEh4UmhoRTJlUHRvS0FQY25VajJHcXpieFVHSE52VXdWd3BXUmVKUEpJcm5XZ3ptUVhSaHR3MnNiRnZyZEVhS3VUTFpwMWFFdGJCeEpZclRB?oc=5",
-      "source": "ノジマ セール ニュース監視",
-      "category": "家電・通販",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-22T11:18:15.134604+09:00"
-    },
-    {
-      "title": "品切れ前にカゴへ入れたい！全品10%オフ「無印良品週間」でみんなが本気で狙っている人気ランキングをカウントダウン（LIMO） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6Ymh1WGxyQlZNQ090eXdLVFczbC1TTlFZQ2RNQmpLQmkySWxiZUdHMzZZVE1IQk1Dczl5ZmdYbjNtMmQ3LThWYjlnUXNaOTRfYjVITkRUaE4zZ0QxNVdkTENZNm5JMFVkSWNsOU9YX01ZUEgtbVdLRGdoUk9YT1k?oc=5",
-      "source": "無印良品週間 ニュース監視",
-      "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-22T11:18:15.134604+09:00"
-    },
-    {
-      "title": "160W出力のサウンドバーが44%オフで1万6,800円に！(44%割引)",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2150219.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 44.0,
-      "price": null,
-      "detected_at": "2026-10-22T11:18:15.134604+09:00"
-    },
-    {
-      "title": "PS5/PS4「ハロウィンセール」など3つのセールがPS Storeで開催(30%割引)",
-      "url": "https://game.watch.impress.co.jp/docs/news/2149860.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 30.0,
-      "price": null,
-      "detected_at": "2026-10-22T11:18:15.134604+09:00"
     }
   ]
 }
