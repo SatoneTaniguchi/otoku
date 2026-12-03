@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-03T04:00:00.325208+09:00",
+  "updated_at": "2026-12-04T07:41:46.230249+09:00",
   "deals": [
+    {
+      "title": "ニトリ創業祭で「Nスリープ」最上位シリーズなど約1400アイテムが特別価格に！大型家具・大型家電の引取料金が無料になることも《12月28日まで》 - 東京バーゲンマニア",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ydVF1WmdRb0lpbktlMDlKWk9GMllIb21DMkFjcmNrRnA2Y1lEdHM2clZoc3I5NWF4OXlQT3BrWDVsX09hdTBVZUxVRnJvNW1fREow?oc=5",
+      "source": "ニトリ セール ニュース監視",
+      "category": "生活雑貨・家具",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-04T07:41:46.230249+09:00"
+    },
+    {
+      "title": "冬の買い替え・年末準備をお得に！LAMA Storeが最大90％OFF＆最大20,000円値下げの楽天スーパーSALEを開催！ - Newscast.jp",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlNFVqdGFNSWlELWViV3NjaV9YMU9OTXFteGxvTmdici1ickxjaVVHZTVXUVgyZU9vNWxxSmNRcWZuN0ZNSG8zdFFHN2s1N1U?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-04T07:41:46.230249+09:00"
+    },
+    {
+      "title": "楽天スーパーSALEで約500本のライブ配信、50％以上の割引クーポンも - ケータイ Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJZDlIdEwxYmVpV0hPSVpaalRyYmdINWV2QTRmekhXejBMaVZJQ2dEbFBVM0lfT0w2b2Mtc0FEQjlaZVNydGdveFFDYWFVb3NybzR2T2pPODJnUkZ6LVpjVkdWMnl6OUE?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-04T07:41:46.230249+09:00"
+    },
+    {
+      "title": "【楽天スーパーSALE】タンスのゲンでスタートから28時間限定、全品5％OFFセール開催！限定クーポンがもらえるライブ配信も - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXOUx0REJMVGw2aGZvOUgxLUZkaFFiekhKU1Vwc2tlVFk1dWNTM1AtcWhOempOT2ZwN0R3YllEbWFsZ0MxMHNicGl3UzVtNWFHY2l6alpCTjlSVWhYQ1ZkY01hSWxlVlli?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-04T07:41:46.230249+09:00"
+    },
+    {
+      "title": "ブラックフライデーはスマートグラスが安い　Ray-Ban Metaは25%OFF(25%割引)",
+      "url": "https://www.watch.impress.co.jp/docs/news/2161751.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 25.0,
+      "price": null,
+      "detected_at": "2026-12-04T07:41:46.230249+09:00"
+    },
     {
       "title": "年末のお買い物をもっとお得に！楽天公式SOPPY店舗、楽天スーパーSALEで人気家電・カメラなどを最大70％OFFで販売 - ニコニコニュース",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JWWdpdHBwSWFfcjBKcXVQZmhZaUVvRERwd2xVNEw5WDR2ak5FVDlqSWhuZVNsQ1hoaWJYY2N1amNzcWNrcDIxMlVxZ1hpWkRKam9pUDdNRThuQlNsVkUxbXB1bmQ3Wmo5?oc=5",
@@ -855,51 +900,6 @@
       "discount_percent": 70.0,
       "price": null,
       "detected_at": "2026-10-24T11:21:29.324725+09:00"
-    },
-    {
-      "title": "ジェットスター、片道3690円～「スーパースターセール」本日開始。深夜早朝便の利用で京成スカイライナーがお得に - トラベル Watch",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81VVhxN29XUDczUHh1bEJJVHo5TEdRa3ZDOVQzUHZCUEtlTlN2SjAtaFMxTlpHaUo5ZnpKNkNUY2N1UDJudk5GMXNHRlNWeVFJbVFiZEc4dkIxN2lPTENIaEYwTTdiWGdO?oc=5",
-      "source": "LCCセール ニュース監視",
-      "category": "旅行",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-24T11:21:29.324725+09:00"
-    },
-    {
-      "title": "大阪府の宿泊割引クーポン・旅行支援情報まとめ｜GoToトラベルや大阪いらっしゃいキャンペーンなど観光需要喚起策一覧 - トラベラーズナビ",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hQXgwSVphaWZDaDhiMTd5VU1VQ1l4azN6M0RhcTdOZzZmc1Y3WjhjNWJiNlU5RWxyd3laQktka2JlM0NkaEJzSHYwUTJoZVlsY1E?oc=5",
-      "source": "テーマパーク割引 ニュース監視",
-      "category": "イベント・レジャー",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-24T11:21:29.324725+09:00"
-    },
-    {
-      "title": "【ノジマオンライン限定】22,000円以上のお買い物でドコモ光がお得！さらに60,000円分ノジマポイント還元！ - 株式会社ノジマ",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fUUlvbHhmQWFYSW9RbWo4dFdUbkxCMjBnRS1LUkUtajhfSFR2ZEttWWNDNGZGeFU5YmNqSjlRZE9XcEF1dGx2ZXB4TVNnZUI3SjlXeVh3OTBLdmJUX2V4WU1NZS1YdEt0SGxtTlFNYXoyUQ?oc=5",
-      "source": "ノジマ セール ニュース監視",
-      "category": "家電・通販",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-23T11:23:50.752968+09:00"
-    },
-    {
-      "title": "「完全にリピーターです」　プライム感謝祭セールで狙い目の“ペットボトルお茶”を紹介！「美味しくて安くてリピート」「毎日飲んでる」（1/2） | ライフ ねとらぼリサーチ - ねとらぼ",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoazNXYnpaSVRLREx4UUJwc3lGMzkwWUp4T1BiSDNzU1VBbUNfRF9iQzFHUkVjZG5OWjZkNy1ZR3h5STByWDFmd3UxaC1sa1p5bEpIWHpsckxncXZpUUhzYTBXTdIBaEFVX3lxTE1EYTJCcUlnSlptOHBENGxTNzRVbzJxNjBFaXZuejJyalgxbm5RdmJ1TlNiMWpmQXU1elc1MzBnYkNzUWYwc0hmYk1kLWtRSTljeHFwTEs4NlN3RDhlaVBpYkNuZDMxN0RJ?oc=5",
-      "source": "ニトリ セール ニュース監視",
-      "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-23T11:23:50.752968+09:00"
-    },
-    {
-      "title": "【最大76％OFF】JESIMAIK、楽天スーパーSALEを9月4日より開催、人気のカー・バイク用品や電動工具などを特別価格で販売 - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pNnJTZlZWVThyQ2g1dy1VX3FMdHV1Yl9iVUhJVVVMQVZJWVktOFBlYVA1aHhlcW5VWGE0ZVBfUVRkRE9tZ2ZsT05DRjNSYm9OSXFtMXdEMWZkRUk?oc=5",
-      "source": "楽天スーパーSALE ニュース監視",
-      "category": "セール速報",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-23T11:23:50.752968+09:00"
     }
   ]
 }
