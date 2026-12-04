@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-04T07:41:46.230249+09:00",
+  "updated_at": "2026-12-04T20:56:31.587225+09:00",
   "deals": [
+    {
+      "title": "ALLMASIL、Qoo10「メガ割」に参加 全商品対象に最大約30%OFF - Dellows News",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wTnVqTVk1djhpaUpkbG85TUcwQnFzVFBsOTQwM19pRDJNXzg2X3NheF9WQzFHQTNaazhhRDh6ZkNYbHhTY3J3?oc=5",
+      "source": "Qoo10メガ割 ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-04T20:56:31.587225+09:00"
+    },
+    {
+      "title": "楽天スーパーセールとAmazonブラックフライデーはどっちが安い？ - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbURkTmpsckViaTZEWWktdko3MG1qNk1iaW1zWE1nakw5dnQ4S0V1eldoNEdnWWtMSDFTUFozS01RdDVvSEQxZnJJSzJFQjBxSTNJMXhSSzdkWTUxQWFmbWdjZW0wUUJDM081c0x6Wi1yLWd5NzN3aUZlX0FnZGR1eHBQaElkRDc3VS0yeVJXVVhzZzNaVDFQc0QxR2lBNksxRjVkMzdKZFo0NkgxZXBwZ3djejdTQUNJaFR3bWY3QkxDZw?oc=5",
+      "source": "楽天トラベル/じゃらん セール ニュース監視",
+      "category": "旅行",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-04T20:56:31.587225+09:00"
+    },
     {
       "title": "ニトリ創業祭で「Nスリープ」最上位シリーズなど約1400アイテムが特別価格に！大型家具・大型家電の引取料金が無料になることも《12月28日まで》 - 東京バーゲンマニア",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ydVF1WmdRb0lpbktlMDlKWk9GMllIb21DMkFjcmNrRnA2Y1lEdHM2clZoc3I5NWF4OXlQT3BrWDVsX09hdTBVZUxVRnJvNW1fREow?oc=5",
@@ -882,24 +900,6 @@
       "discount_percent": null,
       "price": null,
       "detected_at": "2026-10-26T11:09:21.192291+09:00"
-    },
-    {
-      "title": "「コスパ最強」「何回リピ購入したか」無印良品週間で買うべき\"日用品\"ベスト3 - 東京バーゲンマニア",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lUUNtUVRQWjJDUURxcC1xOFhmN3Uyb0VaRENLdVJTazBrbFFMOFhmSUJfWVY2NDIybUh1MlVuNkszWExHYko3NkZraDROVGJjY0FR?oc=5",
-      "source": "無印良品週間 ニュース監視",
-      "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-25T11:08:50.216212+09:00"
-    },
-    {
-      "title": "「サイバーパンク2077」70%オフで2,633円！ もうすぐ終了のセール情報まとめ【10月24日更新】(70%割引)",
-      "url": "https://game.watch.impress.co.jp/docs/news/2150732.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 70.0,
-      "price": null,
-      "detected_at": "2026-10-24T11:21:29.324725+09:00"
     }
   ]
 }
