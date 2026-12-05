@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-04T20:56:31.587225+09:00",
+  "updated_at": "2026-12-05T14:02:07.637660+09:00",
   "deals": [
+    {
+      "title": "最大60％OFF！GreenOcean楽天市場店で「楽天スーパーSALE」開催 “まさるサンタのよくばりクリスマス市”も同時開催中 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lYVR3VEJLUUZ5TzhlVkJzSFduMjdsWTJybE1NWXFuS0RnYkhZRk12RHI1a1BMd24zSTJqWV9hR1p0VDJNUXZPU09tMnZNSkhhNnB4RzdWN1NfaGRUMktRSlFnYS1aYURSdWc?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-05T14:02:07.637660+09:00"
+    },
     {
       "title": "ALLMASIL、Qoo10「メガ割」に参加 全商品対象に最大約30%OFF - Dellows News",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wTnVqTVk1djhpaUpkbG85TUcwQnFzVFBsOTQwM19pRDJNXzg2X3NheF9WQzFHQTNaazhhRDh6ZkNYbHhTY3J3?oc=5",
@@ -891,15 +900,6 @@
       "discount_percent": null,
       "price": null,
       "detected_at": "2026-10-27T11:46:29.173392+09:00"
-    },
-    {
-      "title": "会員ならほぼ全品10％オフ！お得な「無印良品週間」は10月23日から11月3日まで開催♡ - 東京バーゲンマニア",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wMWR5QVk4N1RKSC10ZFdmUzNDanRUU29Ib1NnVXVTQWJCck0wbnhIR19IYk54S0RvWlB3TnEwSHNOWHYwRGlIMGE0STRuNHV2SnBZ?oc=5",
-      "source": "無印良品週間 ニュース監視",
-      "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-26T11:09:21.192291+09:00"
     }
   ]
 }
