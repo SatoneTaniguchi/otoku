@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-05T14:02:07.637660+09:00",
+  "updated_at": "2026-12-06T13:42:55.772536+09:00",
   "deals": [
+    {
+      "title": "Kindleマンガ・本もブラックフライデー 「ハンターハンター」など集英社50%OFFクーポン(50%割引)",
+      "url": "https://www.watch.impress.co.jp/docs/news/2162255.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 50.0,
+      "price": null,
+      "detected_at": "2026-12-06T13:42:55.772536+09:00"
+    },
+    {
+      "title": "【最大50%オフ】楽天スーパーセール12月 事前配布中のクーポンまとめ - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNllQaTF4R1RlSW0wQVg2SDF4c3lIdnVhcTRXcnB2NjlfQ1NRLW5jbEpfZDBpOXdPb01WSzUwQXFTbEdtcG1fMTlTOXRLXzZPcThPaGV6WkJFY3N5MEE5bmNxNXZKUDFYQVF2SUY5WmoyaDNBYXJWSnM5S1NUVGFlWjRpeUUtc2VhVGRfMGpYdjloYWhfNzZJUVFKRnlIQWNISmpJQV9TcHgwTml4bUpkM25jQTc2QkVzWHJpMkM5WWlsMmlZay1vTlRvT1U3cV9oN1E?oc=5",
+      "source": "楽天トラベル/じゃらん セール ニュース監視",
+      "category": "旅行",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-06T13:42:55.772536+09:00"
+    },
     {
       "title": "最大60％OFF！GreenOcean楽天市場店で「楽天スーパーSALE」開催 “まさるサンタのよくばりクリスマス市”も同時開催中 - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lYVR3VEJLUUZ5TzhlVkJzSFduMjdsWTJybE1NWXFuS0RnYkhZRk12RHI1a1BMd24zSTJqWV9hR1p0VDJNUXZPU09tMnZNSkhhNnB4RzdWN1NfaGRUMktRSlFnYS1aYURSdWc?oc=5",
@@ -879,24 +897,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfYVdWMTlNTG5zTkJBNE43OU1YdURwbGs5cG1sWUlwLTRDNWZic2lBd2VpcnV6cjJKaXphRktSTHFOVVRrUF9aWlM2NkFtbzRDVi10Tw?oc=5",
       "source": "無印良品週間 ニュース監視",
       "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-27T11:46:29.173392+09:00"
-    },
-    {
-      "title": "スプリング・ジャパン、国内線片道3111円のタイムセール。インスタで往復航空券プレゼントも - トラベル Watch",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4WWlQN1c2c0JnN01EN2R3cUtKQk1zM2hvamlhOGp0cHdmNWc5QjdkMHYtUnVOSWhxb1lWRzBwdTJpQ0VkajZKd0RhMnRSNWVPc2N4STM2V2lQNVYtNGRoQk9pSFhXajVo?oc=5",
-      "source": "LCCセール ニュース監視",
-      "category": "旅行",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-27T11:46:29.173392+09:00"
-    },
-    {
-      "title": "11月11日は「滑走路の日」！「新しい風に乗ってTAKE OFFキャンペーン」を開催 - Newscast.jp",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jbGZqTFppcmc4VEtyclRIQkt5VXN0UlEyOXlYeFM3cVIzekhwT2hNVnZJbDNXSHNmNS1mbVJPYnppOVRMNXdRNEtZSWQ2bnc?oc=5",
-      "source": "LCCセール ニュース監視",
-      "category": "旅行",
       "discount_percent": null,
       "price": null,
       "detected_at": "2026-10-27T11:46:29.173392+09:00"
