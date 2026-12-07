@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-06T13:42:55.772536+09:00",
+  "updated_at": "2026-12-07T14:00:38.142026+09:00",
   "deals": [
+    {
+      "title": "楽天スーパーセールで半額になる目玉商品は？食品や家電のお得な買い方は？｜2026年11月 - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcEt5NHRjeGMzeW16R3gzdHlPX3BOMGwxVUtva3VxcmJGNnBtSE02WFFHT2hzR3JvYkZRMUZKR1g2LXRvWlQ5WnUzYk1pSG1TWmNueERsSmlZemZ2V3VMeG9wdzU3eGZncTAtS0RUdnUybEFwZFN4Ynp3cVhqd09yc3dmSUhMT1BXdU8ycnUzS0w2S0hHMEtMQmxiR3VHNjd2M29TQzJHS1Fab0dkYW9URUZEcDNSdXl1czZmUHBSYWpfdw?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-07T14:00:38.142026+09:00"
+    },
+    {
+      "title": "【ゲームアクセサリーが最大70%OFF 】 「FIRME」が楽天スーパーSALEで独自イベントを開催！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4R25KalhlUUpEVW9FcUlVTld0VzMtLTBtVXRxVzhCMmt3LVpLWll4Q05wby1MSkZlb2REWF8xdVh0blUzZklIRmFEaHhVOVVaaTBpS19LOW9odzNuTnZUalc0R2U0T3V0T3c?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-07T14:00:38.142026+09:00"
+    },
+    {
+      "title": "クリスマス・お正月に！楽天スーパーセール12月で買うべきアイテム50選 - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQmNMT1c4UlM0TEpPNzJqQW9COW1uQUIzd1RVY3hJb3FMY1VCTy11QjR1d1N6Sk9YMDYxUjF5ZldHQlFNcGVLZEs4VFdsSkRVRTNfc3ZaLXFSSXVQMVJYeG0tajI4ZEJCNnhMQTdhb1Z4VmNWcnFYMDdkeFMzUXZkcW4xVWs3OEVnYUhaX0ZKbVpiekJLcTFKU0xBdW5aWEpzZ0Y1dUtSSXNmUDdOU0VXTzFDOEU1aUFrbVlxVjJ0TXZMRzc2T3F2YlgxRkJKTExZMWptcHVmUWZrVERkWmRJ?oc=5",
+      "source": "楽天トラベル/じゃらん セール ニュース監視",
+      "category": "旅行",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-07T14:00:38.142026+09:00"
+    },
     {
       "title": "Kindleマンガ・本もブラックフライデー 「ハンターハンター」など集英社50%OFFクーポン(50%割引)",
       "url": "https://www.watch.impress.co.jp/docs/news/2162255.html",
@@ -873,33 +900,6 @@
       "discount_percent": null,
       "price": null,
       "detected_at": "2026-10-28T11:55:02.430578+09:00"
-    },
-    {
-      "title": "プライム感謝祭2026は10月16日～19日（先行10月13日～）｜Amazonセールはいつ？年間スケジュール - セレクトラ",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83OEdYRlpwQlo4MGNiVmJtc2JQekRmR2NUam9VTjl6azdVQjVraDFiU3l0U1ZKc3R0QTF4WjJySU5iSFc5eWFvdnlkTjZtaDF0ZDZadDNsbzEwd0k?oc=5",
-      "source": "Amazon プライムセール ニュース監視",
-      "category": "セール速報",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-28T11:55:02.430578+09:00"
-    },
-    {
-      "title": "TORRASの半固体電池バッテリー、Amazonで20% OFF。厚さ14mmの薄型設計(20%割引)",
-      "url": "https://av.watch.impress.co.jp/docs/news/todayssales/2151565.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 20.0,
-      "price": null,
-      "detected_at": "2026-10-28T11:55:02.430578+09:00"
-    },
-    {
-      "title": "最大20％還元も！無印良品週間をさらにお得にする方法 (1/4) - ASCII.jp",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfYVdWMTlNTG5zTkJBNE43OU1YdURwbGs5cG1sWUlwLTRDNWZic2lBd2VpcnV6cjJKaXphRktSTHFOVVRrUF9aWlM2NkFtbzRDVi10Tw?oc=5",
-      "source": "無印良品週間 ニュース監視",
-      "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-27T11:46:29.173392+09:00"
     }
   ]
 }
