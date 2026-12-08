@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-07T14:00:38.142026+09:00",
+  "updated_at": "2026-12-08T17:55:57.534793+09:00",
   "deals": [
+    {
+      "title": "【楽天スーパーSALE】ニューバランスの公式楽天市場店で最大半額セールが開催中 - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NM3VHaGxnd2lfOWhVbVVLU2tIX1loYm82RzB0WXVFa0o3UEhVSkhDOWF4eUdDQzhKZnd3ZnRsMGhQRy1OLWRIVDJfbXBZQ3lLVnJaWUlFN0NZV3RqdjZF?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-08T17:55:57.534793+09:00"
+    },
+    {
+      "title": "買い逃しがあるなら「楽天スーパーSALE」へ！半額セール＆ポイント最大47.5倍で年末のまとめ買いがお得 - PHILE WEB",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16WTN3aFlnZUZvcGx5SU00a3JRbFBaejFWZmNBYi10M1h5SnJCNzVHY251UDZrLXJhU1NvYzdMWkg0cXkwRm9mVXlMenM4ZGQ2UGttVkRiLW12WXlmbFhDTThjTC10QQ?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-08T17:55:57.534793+09:00"
+    },
+    {
+      "title": "LIPSがQoo10メガ割とコラボ企画を実施 特設タブ開設や限定クーポン配布 - Dellows News",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ueDV3WVlBUWNTVFdNUzNWWlZncmxBWl96QkFpcElXOE1ZYVBtZkJTa3hDRmRUc0hXMGVzN214VWVfTmVvQnVv?oc=5",
+      "source": "Qoo10メガ割 ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-08T17:55:57.534793+09:00"
+    },
+    {
+      "title": "4Kブルーレイも低価格のブラックフライデー最終日。カメラネガからレストアした「セブン」が59%オフ(59%割引)",
+      "url": "https://av.watch.impress.co.jp/docs/news/2162534.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 59.0,
+      "price": null,
+      "detected_at": "2026-12-08T17:55:57.534793+09:00"
+    },
     {
       "title": "楽天スーパーセールで半額になる目玉商品は？食品や家電のお得な買い方は？｜2026年11月 - Goal.com",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcEt5NHRjeGMzeW16R3gzdHlPX3BOMGwxVUtva3VxcmJGNnBtSE02WFFHT2hzR3JvYkZRMUZKR1g2LXRvWlQ5WnUzYk1pSG1TWmNueERsSmlZemZ2V3VMeG9wdzU3eGZncTAtS0RUdnUybEFwZFN4Ynp3cVhqd09yc3dmSUhMT1BXdU8ycnUzS0w2S0hHMEtMQmxiR3VHNjd2M29TQzJHS1Fab0dkYW9URUZEcDNSdXl1czZmUHBSYWpfdw?oc=5",
@@ -864,42 +900,6 @@
       "discount_percent": null,
       "price": null,
       "detected_at": "2026-10-29T12:19:31.111889+09:00"
-    },
-    {
-      "title": "【2026年】全商品10%OFF！無印良品週間で買うべきおすすめ食品アイテム。実際に使って選んだリピ買い商品 - BAILA（バイラ）",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Bck9kbmF4OGtxZEJZV25MZEVKcHZVTmFpYUlScllURVhfV2xuWko1LTZsaVJvUEsyeHFTVXN3OVJiMDl0aWRzdEduZkhkeFItbFBDOUtta3BOdlJVRHdv?oc=5",
-      "source": "無印良品週間 ニュース監視",
-      "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-29T12:19:31.111889+09:00"
-    },
-    {
-      "title": "10.1型Androidタブレットが53%オフで1万1,399円に！Amazonで特価(53%割引)",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2152091.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 53.0,
-      "price": null,
-      "detected_at": "2026-10-29T12:19:31.111889+09:00"
-    },
-    {
-      "title": "【無印良品週間】10%オフの今こそ狙いたい！ ムジラー3人が本当に買ってよかった名品11選。リアルな愛用理由を聞いてみました！ - リンネル.jp",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JVHVnQmRnRGpaWFlyWFRXUk9OOElhQzJ1NExvcktOaF9qNDh3cko2SVc1VzJ6WE5yazAwVzZQRVk4NGs4Q0xVaXdPS01ldjhUVDhSWDNR?oc=5",
-      "source": "無印良品週間 ニュース監視",
-      "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-28T11:55:02.430578+09:00"
-    },
-    {
-      "title": "Amazonプライム感謝祭2026でポイントを効率的に貯めるには？Amazonポイント最大1万ポイント還元＆dポイント最大20％還元の条件を解説（LIMO） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoWG9EM2EwMEJMTUlyYVdTejVPSUxnVjV2LWlYN1Z1QWhXdnEyUGhPNEU4YlQzS1doQUZMbC1pZzh4bzJtOTFWQU5YSG1qOXZoOC1fRlNXNnluRHhNNjZjcnp5LW9jOVFlVE1EVmdpQTRHRktySHpacEdaaV9aTzQ?oc=5",
-      "source": "Amazon プライムセール ニュース監視",
-      "category": "セール速報",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-28T11:55:02.430578+09:00"
     }
   ]
 }
