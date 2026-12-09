@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-08T17:55:57.534793+09:00",
+  "updated_at": "2026-12-09T17:23:35.356270+09:00",
   "deals": [
+    {
+      "title": "【開催中】今年最後の楽天スーパーセールまとめ - ふくおかナビ",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tVWRJdmRoekUwVmdOYnVTSVNZUWtqUGxJRjhpbXVIT2xFV1lBWm5idXNWQ1ZJV1EtbDcyY3BrdVpIWmU1UENuT3pn?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-09T17:23:35.356270+09:00"
+    },
     {
       "title": "【楽天スーパーSALE】ニューバランスの公式楽天市場店で最大半額セールが開催中 - ライブドアニュース",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NM3VHaGxnd2lfOWhVbVVLU2tIX1loYm82RzB0WXVFa0o3UEhVSkhDOWF4eUdDQzhKZnd3ZnRsMGhQRy1OLWRIVDJfbXBZQ3lLVnJaWUlFN0NZV3RqdjZF?oc=5",
@@ -891,15 +900,6 @@
       "discount_percent": null,
       "price": null,
       "detected_at": "2026-10-30T12:21:25.076949+09:00"
-    },
-    {
-      "title": "「ワンオペの強い味方」無印良品週間でストック買いしておきたいほど美味しい\"冷凍食品\"ベスト3 - 東京バーゲンマニア",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51MTJXdW5sNFVVRFYweWJuMEpLSWZ5NVRvNk5wNlJ1ZTVfeHdDWWpsVWhoSEV2UUgtV3Z1V3NfUmJtTXBNTlprVmFURk53M21GLTVV?oc=5",
-      "source": "無印良品週間 ニュース監視",
-      "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-29T12:19:31.111889+09:00"
     }
   ]
 }
