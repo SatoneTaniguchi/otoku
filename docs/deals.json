@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-09T17:23:35.356270+09:00",
+  "updated_at": "2026-12-10T20:56:10.443060+09:00",
   "deals": [
+    {
+      "title": "【本日0のつく日】楽天で買うのが大正解！ 「ニトリ」の名品がコレ｜楽天スーパーセール - 360LiFE",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMS3A5REllU0E1cUdOOVhqZWhKWWpKRWV2LVllNGRxaGJiQUZqTFhiaXh6QVJZbFZWdnB6TDNtSWdHRE9qVVhSVjNWU3pERDV2ZF9kcFRCRXFBbG1C?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-10T20:56:10.443060+09:00"
+    },
+    {
+      "title": "XPPen、液晶タブレットが最大25%オフになるクリスマスセール(25%割引)",
+      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2163500.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 25.0,
+      "price": null,
+      "detected_at": "2026-12-10T20:56:10.443060+09:00"
+    },
+    {
+      "title": "楽天スーパーセールはいつまで？最終日におすすめのアイテムまとめ - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOTNpN2pqTld6a1FsQWhRbXNaVVVKU2tkdWRxc1Y4UkREaVg1aS1zMFdwU2tqOTVVNWNDNmtmcHlEb2FKcThqWWxlYkdkejJ2emhhRTV1SFhvY1dVdlNzWHNwd0VzZHJndDE1WUNZNER3MzNpNGJKOFZFZ0FDZWkwcFZ4UFVxNXZuaHBPc0o3Y0M3NUtCaU5pcnpMQWhRZExHQWQwVjY5MFBCYVlJd1o1N3Z1eUMyRFVKMzR0Z2RPc3BzQVVRZzQ3a1BnSQ?oc=5",
+      "source": "楽天トラベル/じゃらん セール ニュース監視",
+      "category": "旅行",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-10T20:56:10.443060+09:00"
+    },
     {
       "title": "【開催中】今年最後の楽天スーパーセールまとめ - ふくおかナビ",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tVWRJdmRoekUwVmdOYnVTSVNZUWtqUGxJRjhpbXVIT2xFV1lBWm5idXNWQ1ZJV1EtbDcyY3BrdVpIWmU1UENuT3pn?oc=5",
@@ -873,33 +900,6 @@
       "discount_percent": null,
       "price": null,
       "detected_at": "2026-11-02T12:10:48.416488+09:00"
-    },
-    {
-      "title": "買い忘れ大丈夫？秋の「無印良品週間」中間人気ランキングを発表！《10％オフは11月3日まで》 - 東京バーゲンマニア",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aenZDOFpaeTVYcVpMUU5TRmQteHFsMkZHMXJBRnJmdy1GeXhUZG4yZ2U1ZDlGemxOZ2hKRG5yMWZ4NlRVcEtXYm5DWXZnUDIycTdB?oc=5",
-      "source": "無印良品週間 ニュース監視",
-      "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-01T12:00:19.510002+09:00"
-    },
-    {
-      "title": "今年こそ優勝すると思って準備していた特価を大放出！「悔しすぎて!!涙も特価も大放出セール」を開催！ - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YVmRzZnZjb2pNZF9yd1pOU1ZNQTVnV3NDcWZyNVA1UF9CNENuUlRPWFJ1UklnU2hGUV9jckZiaGtJNDVNZ0RHZzNDekY5TFpWcmsxd2diQ2lzVGN1cnJkVVRHV2ZCMldN?oc=5",
-      "source": "ノジマ セール ニュース監視",
-      "category": "家電・通販",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-31T12:05:59.094944+09:00"
-    },
-    {
-      "title": "【2026年10月速報】スマホ投げ売りキャンペーンのセール情報!お得な15機種はコレ! | スマホプラネット - https://economical.co.jp/",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwajZJQlpYZVVzc0hQb08wYmdwaHpkNXZjTmdkWmdVU1pPMk0zX2tNM1l6aHg0QThaMFdWRTZxOHFqdnY1VWNJ?oc=5",
-      "source": "ヤマダ電機 セール ニュース監視",
-      "category": "家電・通販",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-10-30T12:21:25.076949+09:00"
     }
   ]
 }
