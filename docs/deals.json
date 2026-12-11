@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-10T20:56:10.443060+09:00",
+  "updated_at": "2026-12-11T21:40:23.617960+09:00",
   "deals": [
+    {
+      "title": "【楽天スーパーSALE】エフシーエル(fcl.)が最大50%OFFセールを開催 車・バイク用品が対象 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15YkhmOWxLZ1BTN25RbFNSX0tKWWUyUGZfWTdVdVd3Uzhla0tPRFBRd2dEa1pYb2dqWllLY2ZBMm8zSEtWZWtCaEhMX0w2UE54ZVE?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-11T21:40:23.617960+09:00"
+    },
     {
       "title": "【本日0のつく日】楽天で買うのが大正解！ 「ニトリ」の名品がコレ｜楽天スーパーセール - 360LiFE",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMS3A5REllU0E1cUdOOVhqZWhKWWpKRWV2LVllNGRxaGJiQUZqTFhiaXh6QVJZbFZWdnB6TDNtSWdHRE9qVVhSVjNWU3pERDV2ZF9kcFRCRXFBbG1C?oc=5",
@@ -889,15 +898,6 @@
       "source": "Impress Watch お得なセール情報まとめ",
       "category": "家電・通販",
       "discount_percent": 27.0,
-      "price": null,
-      "detected_at": "2026-11-02T12:10:48.416488+09:00"
-    },
-    {
-      "title": "【2026】スプリング・ジャパンのセール 次回いつ？「新しい風に乗ってTAKE OFFキャンペーン」と過去の実績 - airstair.jp",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MOENLandvR1IzVDFIRGRTczRvbDU5ZkRSYzhxWkFDWEdnUUEtN1JpZENqZnY1eElkZ0syZTFoN2hDQ3c1eldGVHZtT1RMdw?oc=5",
-      "source": "LCCセール ニュース監視",
-      "category": "旅行",
-      "discount_percent": null,
       "price": null,
       "detected_at": "2026-11-02T12:10:48.416488+09:00"
     }
