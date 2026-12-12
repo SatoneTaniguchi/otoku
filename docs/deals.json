@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-11T21:40:23.617960+09:00",
+  "updated_at": "2026-12-12T21:51:25.284578+09:00",
   "deals": [
+    {
+      "title": "Amazonの次のセールはいつ？初売り2027は1月3日（日）から5日間の見込み｜年末年始のセール予定（FUNQ） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56Zks5WFdKUW8xdVpTY0U0SDFOU2tRVzZEMHFURmtDMjJyZWZkREZxQ09ReG53dXplb0o4N3dSekRLT2FaSGp0NVNTc294akpUUW1SbHBDRU5IdFJsT1lhdFBPNDVoaVlYazZrTnBlU1c4MDRVQTlCQTdDWV9pRHM?oc=5",
+      "source": "Amazon プライムセール ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-12T21:51:25.284578+09:00"
+    },
     {
       "title": "【楽天スーパーSALE】エフシーエル(fcl.)が最大50%OFFセールを開催 車・バイク用品が対象 - 山陽新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15YkhmOWxLZ1BTN25RbFNSX0tKWWUyUGZfWTdVdVd3Uzhla0tPRFBRd2dEa1pYb2dqWllLY2ZBMm8zSEtWZWtCaEhMX0w2UE54ZVE?oc=5",
@@ -889,15 +898,6 @@
       "source": "無印良品週間 ニュース監視",
       "category": "生活雑貨・家具",
       "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-02T12:10:48.416488+09:00"
-    },
-    {
-      "title": "天下一品やココ壱味のベビースターが最大27%オフ！Amazonでお得(27%割引)",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2152990.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 27.0,
       "price": null,
       "detected_at": "2026-11-02T12:10:48.416488+09:00"
     }
