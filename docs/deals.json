@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-12T21:51:25.284578+09:00",
+  "updated_at": "2026-12-13T19:40:40.074774+09:00",
   "deals": [
+    {
+      "title": "ジェットスター・ジャパン、台湾4路線でセール開催 片道7,990円から - TRAICY（トライシー）",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vR0c5NmtaR0djcVFUTEw1SXBCajN3NWZCWlJtdTJGc1JNTXhabjVJNWp1TGlNRnp4dDQ4THhGNEFuUU1qcnhWdnZ6MHVsRzkxRG0yaS1YZw?oc=5",
+      "source": "LCCセール ニュース監視",
+      "category": "旅行",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-13T19:40:40.074774+09:00"
+    },
     {
       "title": "Amazonの次のセールはいつ？初売り2027は1月3日（日）から5日間の見込み｜年末年始のセール予定（FUNQ） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56Zks5WFdKUW8xdVpTY0U0SDFOU2tRVzZEMHFURmtDMjJyZWZkREZxQ09ReG53dXplb0o4N3dSekRLT2FaSGp0NVNTc294akpUUW1SbHBDRU5IdFJsT1lhdFBPNDVoaVlYazZrTnBlU1c4MDRVQTlCQTdDWV9pRHM?oc=5",
@@ -888,15 +897,6 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGNi04TG12ZUxZT1JaYnVMQndjajhRVjVrOFE0VzVwS0s2QVBudzhlVGlsRmx0MEt0MHFzaGRWcnNTQmE4VjZpek5fU2xNenpMcXhTd1htYmp2TlpEYWVBbmwydUpvaklM?oc=5",
       "source": "ノジマ セール ニュース監視",
       "category": "家電・通販",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-02T12:10:48.416488+09:00"
-    },
-    {
-      "title": "【無印良品週間】全品10%OFF！チェック必須の「本当に買って良かった愛用品」ランキング！【元インテリアコーディネーターのベストバイ】 - BAILA（バイラ）",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10YWRoSEM3Z0VBVG9qYXdCWFh3b1VDcnJ3LXI2SmhWVlNOVzZYY2t3NjlhSHI0NU94VmlwTTlodmZlQ0U1aFhlaVhhLU9oVXVPUUZNQmFnZVJ5ZUU?oc=5",
-      "source": "無印良品週間 ニュース監視",
-      "category": "生活雑貨・家具",
       "discount_percent": null,
       "price": null,
       "detected_at": "2026-11-02T12:10:48.416488+09:00"
