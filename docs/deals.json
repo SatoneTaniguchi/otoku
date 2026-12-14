@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-13T19:40:40.074774+09:00",
+  "updated_at": "2026-12-14T20:24:40.236127+09:00",
   "deals": [
+    {
+      "title": "【AGM楽天市場店】クリスマス限定SALE開催！人気イヤホン5製品が最大3,000円OFF、12月21日まで期間限定クーポン配布 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tQ19IQjJ2LVhsM2ZpTUhnZ0F0dlVQMGIzM3Njb3JjSFRvTUMzZm9YOXRQZDJrM2hCcldwbzlOakt3NmVFS2VUYXdYeVFSY2dRODI3R1pweXVJVVFacF9weEtRMHNUY0hVUnRRRUNjSy1vZw?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-14T20:24:40.236127+09:00"
+    },
+    {
+      "title": "ディズニープラスのキャンペーンは？2026年12月に使える割引・dポイント特典とお得な入り方 - アニメ！アニメ！",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqNzRkd1Zsb1hKRkJsQUdLQlhfdThvOWJ6dHJtRVU5N3VvcXJPRUEyelhaMnhadDFsbEtva3dpNjFoeVI3dXh6TFFRQjlTdGo5QmRITXl4X0o1S2xvMFM5MGRR?oc=5",
+      "source": "テーマパーク割引 ニュース監視",
+      "category": "イベント・レジャー",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-14T20:24:40.236127+09:00"
+    },
     {
       "title": "ジェットスター・ジャパン、台湾4路線でセール開催 片道7,990円から - TRAICY（トライシー）",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vR0c5NmtaR0djcVFUTEw1SXBCajN3NWZCWlJtdTJGc1JNTXhabjVJNWp1TGlNRnp4dDQ4THhGNEFuUU1qcnhWdnZ6MHVsRzkxRG0yaS1YZw?oc=5",
@@ -882,24 +900,6 @@
       "discount_percent": null,
       "price": null,
       "detected_at": "2026-11-03T13:26:52.191770+09:00"
-    },
-    {
-      "title": "福島県の旅行支援「また来て割」第4期11月1日予約開始、宿泊1人3,000円割引 - トラベラーズナビ",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wSXJHbUhPTklqdll0X2NMYXJBckpUNWxEYVhSVlZRYlRxZ2U0RVFxaHZYNTNNZHNwUnFOaUJhNHZ5YkJ4aGhodmh4RjIxY1ZFbGgwdXE4N3J5bzVmbzc0YjNsUEJUelFv?oc=5",
-      "source": "楽天トラベル/じゃらん セール ニュース監視",
-      "category": "旅行",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-03T13:26:52.191770+09:00"
-    },
-    {
-      "title": "ノジマ ホームズ新川崎店がオープン！～最大20％還元のオープンセール開催～ - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGNi04TG12ZUxZT1JaYnVMQndjajhRVjVrOFE0VzVwS0s2QVBudzhlVGlsRmx0MEt0MHFzaGRWcnNTQmE4VjZpek5fU2xNenpMcXhTd1htYmp2TlpEYWVBbmwydUpvaklM?oc=5",
-      "source": "ノジマ セール ニュース監視",
-      "category": "家電・通販",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-02T12:10:48.416488+09:00"
     }
   ]
 }
