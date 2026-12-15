@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-14T20:24:40.236127+09:00",
+  "updated_at": "2026-12-16T02:27:44.470130+09:00",
   "deals": [
+    {
+      "title": "【楽天スーパーSALE開催】 メンズコスメのザスも参戦。人気8商品が最大40％OFF - アットプレス",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjBBMDhzV29nRk5BX3pPOEQ2blo1eG4wQ2dMX0ZWdzNNSlFtN1dQc2JjU1FMS0JaWUZraXlXeUdZYnhSdFdjQVM0enEtQXNDNTBNemx6YkxjUGQtbWlXLWFMVnhmVEkzR1ZqcmJ3QUVhTXBqOHZTbHBHcWJCeU0xSWd6UmxFaDBhcEV4a25yWE9NbTQtS1VnQTlKRlVQMTVlemR2TkFNZUx6YjVYVGhRWDhMaw?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-16T02:27:44.470130+09:00"
+    },
     {
       "title": "【AGM楽天市場店】クリスマス限定SALE開催！人気イヤホン5製品が最大3,000円OFF、12月21日まで期間限定クーポン配布 - Infoseek",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tQ19IQjJ2LVhsM2ZpTUhnZ0F0dlVQMGIzM3Njb3JjSFRvTUMzZm9YOXRQZDJrM2hCcldwbzlOakt3NmVFS2VUYXdYeVFSY2dRODI3R1pweXVJVVFacF9weEtRMHNUY0hVUnRRRUNjSy1vZw?oc=5",
@@ -888,15 +897,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LNTFMVG1kWHpDWE90YzltVlNDZFhYWWh0Q3ppYkVPSVZmbncxc01pcFhid19MQThZVWROOGRMSFc2dml2NHRWVjQ1bWNac25Xb1UyU2NxR3lpYTdjUWlBWTk5MUtqUQ?oc=5",
       "source": "ノジマ セール ニュース監視",
       "category": "家電・通販",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-03T13:26:52.191770+09:00"
-    },
-    {
-      "title": "楽天トラベルスーパーセール、次回開催時も速報！半額プランやクーポン・ポイント還元併用の攻略法と便利なリンク集 - トラベラーズナビ",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5acGhnUy04OElXb0ZsVE9hZHYtY3E2ZHI0ZFpTX3pzWmM5WURZaWUxeVBiQk9jQkQzM2N3X1IxVHdHSGxkcEVaVXozUWJpaU5rVW9lOE0yYTlzN3ZXMnV2Q3FkMm12aU9z?oc=5",
-      "source": "楽天スーパーSALE ニュース監視",
-      "category": "セール速報",
       "discount_percent": null,
       "price": null,
       "detected_at": "2026-11-03T13:26:52.191770+09:00"
