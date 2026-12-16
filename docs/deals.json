@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-16T02:27:44.470130+09:00",
+  "updated_at": "2026-12-16T19:30:25.260871+09:00",
   "deals": [
+    {
+      "title": "早期終了｜【20%ポイント還元】teppay（テッペイ）キャンペーン実施中！ノジマで使える！ - 株式会社ノジマ",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KQ2JiTmxDZlV1LTgxRHNaZ19CNnpZTUZZRERNZW1qbmNOdTU5eDhYY3ozRU5IaTVNT0x5RDJ1d2lLaFljdExRZzRHVU9vUE5CcWc?oc=5",
+      "source": "ノジマ セール ニュース監視",
+      "category": "家電・通販",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-16T19:30:25.260871+09:00"
+    },
+    {
+      "title": "ガソリンスタンド「割引デー」に客集中 国の補助金縮小で値上がり… - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlaXNJYkZvOWllaXUyTzRtRko2WS1HQmxUb1o3M1p4bU1pS1AyT3FZSTNOMWYzemMtYjNoQXJ4VFc2QWJSa2JZbThKOEd4cldaS1pqZ2dRQ1NwOVMyMEJfTnhGb0c2UUd1NVR5UGpTX0p2QdIBd0FVX3lxTFB4N21tX19vcUEwcEFGbkFtb0RmcGlIbmpEeE9IY3lMWVlCdThXeFQyd2prcjdKdEZvOE5vVVRra2N0VXdwQzBNel9wamVFc3pCd2V1TjFzeVVnS3BYZ0VKOWxzM2otM0NhcWYyODVrVjFlZnBJS2Y0?oc=5",
+      "source": "映画・美術館割引デー ニュース監視",
+      "category": "イベント・レジャー",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-16T19:30:25.260871+09:00"
+    },
     {
       "title": "【楽天スーパーSALE開催】 メンズコスメのザスも参戦。人気8商品が最大40％OFF - アットプレス",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjBBMDhzV29nRk5BX3pPOEQ2blo1eG4wQ2dMX0ZWdzNNSlFtN1dQc2JjU1FMS0JaWUZraXlXeUdZYnhSdFdjQVM0enEtQXNDNTBNemx6YkxjUGQtbWlXLWFMVnhmVEkzR1ZqcmJ3QUVhTXBqOHZTbHBHcWJCeU0xSWd6UmxFaDBhcEV4a25yWE9NbTQtS1VnQTlKRlVQMTVlemR2TkFNZUx6YjVYVGhRWDhMaw?oc=5",
@@ -882,24 +900,6 @@
       "discount_percent": 21.0,
       "price": null,
       "detected_at": "2026-11-05T13:03:01.367808+09:00"
-    },
-    {
-      "title": "【激安】PS5、Switch2「FF7リバース」がなんと85%OFFの986円で販売中！(85%割引)",
-      "url": "https://game.watch.impress.co.jp/docs/news/2153378.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 85.0,
-      "price": null,
-      "detected_at": "2026-11-04T12:45:16.104864+09:00"
-    },
-    {
-      "title": "ノジマ、日本シリーズの結果を受けた「悔しすぎて!!涙も特価も大放出セール」。10/31より緊急開催 - PHILE WEB",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LNTFMVG1kWHpDWE90YzltVlNDZFhYWWh0Q3ppYkVPSVZmbncxc01pcFhid19MQThZVWROOGRMSFc2dml2NHRWVjQ1bWNac25Xb1UyU2NxR3lpYTdjUWlBWTk5MUtqUQ?oc=5",
-      "source": "ノジマ セール ニュース監視",
-      "category": "家電・通販",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-03T13:26:52.191770+09:00"
     }
   ]
 }
