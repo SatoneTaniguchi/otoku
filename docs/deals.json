@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-16T19:30:25.260871+09:00",
+  "updated_at": "2026-12-17T12:48:50.723438+09:00",
   "deals": [
+    {
+      "title": "ゲーミングPC最新情報・セール一覧【2026年最新】ドスパラ・マウスコンピューター・Amazonセールまとめ - GameWith",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHSUU4bjNPMzhXaVFyRnRKTGx5VjZiNGVyWkhDM3FoNkpPeDJyQTJlcERnc090ZFh0WU1VMDNGeHEwQUJxaUh0c21NOTE?oc=5",
+      "source": "ヤマダ電機 セール ニュース監視",
+      "category": "家電・通販",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-17T12:48:50.723438+09:00"
+    },
+    {
+      "title": "最大70%オフ！ Switchタイトルを対象とした「qureateオータムセール」開催中(70%割引)",
+      "url": "https://game.watch.impress.co.jp/docs/news/2165565.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 70.0,
+      "price": null,
+      "detected_at": "2026-12-17T12:48:50.723438+09:00"
+    },
     {
       "title": "早期終了｜【20%ポイント還元】teppay（テッペイ）キャンペーン実施中！ノジマで使える！ - 株式会社ノジマ",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KQ2JiTmxDZlV1LTgxRHNaZ19CNnpZTUZZRERNZW1qbmNOdTU5eDhYY3ozRU5IaTVNT0x5RDJ1d2lLaFljdExRZzRHVU9vUE5CcWc?oc=5",
@@ -882,24 +900,6 @@
       "discount_percent": 58.0,
       "price": null,
       "detected_at": "2026-11-06T13:01:00.716844+09:00"
-    },
-    {
-      "title": "XZILEXのラピッドトリガー対応キーボード「X72J」が25%オフ、1万1,980円(25%割引)",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2153605.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 25.0,
-      "price": null,
-      "detected_at": "2026-11-05T13:03:01.367808+09:00"
-    },
-    {
-      "title": "REGZAの34型湾曲ゲーミングモニターがAmazonで21%オフ(21%割引)",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2153519.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 21.0,
-      "price": null,
-      "detected_at": "2026-11-05T13:03:01.367808+09:00"
     }
   ]
 }
