@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-17T12:48:50.723438+09:00",
+  "updated_at": "2026-12-19T11:58:51.002093+09:00",
   "deals": [
+    {
+      "title": "【Amazonタイムセール祭り開催】メンズコスメのザス 人気商品が 25％OFF で販売 - アットプレス",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORUtyUlRNbUlHWG0zOXBZMnU0REpBRjE5djJpSHBzM3RZaklRVlBRcmFoVGtPMC14NV9fR3BIZ25GYUREREtscUthNWYtTDVURFlzcUEtZjVfWFdGREp1OUxOZURVUHZ0OVVBU3BfNGRkaWlWaHFfNzlwNjFobTVxZWpBeFRTNm1SM25IV2xGWEVWUFlHaXl6Qnh0T29sS0FnTGZ6LVh2MzNRWjM0OEdfaklJdw?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-19T11:58:51.002093+09:00"
+    },
+    {
+      "title": "もうすぐ終了のセール情報まとめ 「ゴースト・オブ・ツシマ ディレクターズカット」67%オフで2,504円！【12月19日更新】(67%割引)",
+      "url": "https://game.watch.impress.co.jp/docs/news/2166010.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 67.0,
+      "price": null,
+      "detected_at": "2026-12-19T11:58:51.002093+09:00"
+    },
+    {
+      "title": "最大80%オフ！KONAMI「ホリデーセール」開催中。『Castlevania: Belmont’s Curse Midnight Edition』と『桃太郎電鉄２」がセール初登場(80%割引)",
+      "url": "https://game.watch.impress.co.jp/docs/news/2166176.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 80.0,
+      "price": null,
+      "detected_at": "2026-12-19T11:58:51.002093+09:00"
+    },
+    {
+      "title": "「龍が如く 極」がセールで破格の298円。めちゃくちゃ安い期間限定90%オフ(90%割引)",
+      "url": "https://game.watch.impress.co.jp/docs/news/2166002.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 90.0,
+      "price": null,
+      "detected_at": "2026-12-19T11:58:51.002093+09:00"
+    },
+    {
+      "title": "ジェットスター、国内17路線でセール。12/18開始、3,790円～ - タビリス",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQOWw2dmRLU1c3T19kTVNEV0ZmQU5FN2xMOTM2SDh6cEV6bUlSc182S3lRUTJ4YlU0MGU5WEotMHY3Wm11d2FXbVpZcGx6bmFnSnU2OG1OSnRJZ3MyNmc?oc=5",
+      "source": "LCCセール ニュース監視",
+      "category": "旅行",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-19T11:58:51.002093+09:00"
+    },
     {
       "title": "ゲーミングPC最新情報・セール一覧【2026年最新】ドスパラ・マウスコンピューター・Amazonセールまとめ - GameWith",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHSUU4bjNPMzhXaVFyRnRKTGx5VjZiNGVyWkhDM3FoNkpPeDJyQTJlcERnc090ZFh0WU1VMDNGeHEwQUJxaUh0c21NOTE?oc=5",
@@ -855,51 +900,6 @@
       "discount_percent": null,
       "price": null,
       "detected_at": "2026-11-13T12:57:08.830435+09:00"
-    },
-    {
-      "title": "家電量販のノジマ「ラブラ２店」11月12日からオープンセール！新潟市中央区 - 新潟日報",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wSWJpd3B3Yl9GdDJLQzAtVW5KRXdBc1VGOGkxMW0zczdBazVzLTlOeERuTmY0LXBxQVE5MU5JalRDbm5zdjhlMU1kc2JMd2tOV2VHdHdMY3FMLXcyaVE?oc=5",
-      "source": "ノジマ セール ニュース監視",
-      "category": "家電・通販",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-11T12:37:39.022605+09:00"
-    },
-    {
-      "title": "LenovoのノートPCやゲーミングAndroidタブレットなどがお得！楽天スーパーSALE - AKIBA PC Hotline!",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUzFDSWxGRURmWE1SYU41SnVqYlNxMjEyRDVWcUY5S3JsQ3IyUTNRTVVNbms1VnJFaUlxanowRUZlRkhxVjBMdGtUVDE3UTVvUV8yTkRQUE8xM05Fd1dFQS03Mmd2QU4xN1dVRWctUV80OW9sWWJfNnduS0hQV3JjSg?oc=5",
-      "source": "楽天スーパーSALE ニュース監視",
-      "category": "セール速報",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-09T12:29:57.192207+09:00"
-    },
-    {
-      "title": "リンクスのオリジナルミニPCやHYTEのPCケースなどが最大20%オフ！楽天お買い物マラソン(20%割引)",
-      "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2154501.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 20.0,
-      "price": null,
-      "detected_at": "2026-11-08T12:07:59.823885+09:00"
-    },
-    {
-      "title": "AmazonスマイルSale、MetaのAIグラス「Ray-Ban Meta」が最大35%OFF(35%割引)",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2154258.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 35.0,
-      "price": null,
-      "detected_at": "2026-11-06T13:01:00.716844+09:00"
-    },
-    {
-      "title": "JBLのディスプレイ付きTWSが58%オフ。サウンドバーも最大42%オフ。AmazonスマイルSale(58%割引)",
-      "url": "https://av.watch.impress.co.jp/docs/news/2153908.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 58.0,
-      "price": null,
-      "detected_at": "2026-11-06T13:01:00.716844+09:00"
     }
   ]
 }
