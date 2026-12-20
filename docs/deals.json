@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-19T11:58:51.002093+09:00",
+  "updated_at": "2026-12-20T11:43:40.397267+09:00",
   "deals": [
+    {
+      "title": "ディズニー・モバイル・オン・ソフトバンク、冬/春の新機種 「DM013SH」と「DM014SH」のオリジナルケースをもれなくプレゼントする 新プログラムや基本料金の割引キャンペーン「今なら割」を実施 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CNE1kNUFBajBsbnpsN3laUWVUUjMtZHpCZGhfc3BkSWlqMHZIYXdZQ0RCTEZjdU8wMU9zQjgxYXE2emM0MkJhRk0wSVRpRnpMVXlSSkpZQjBheVhEOFJ2X3ptb255UWM4aGVF?oc=5",
+      "source": "テーマパーク割引 ニュース監視",
+      "category": "イベント・レジャー",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-20T11:43:40.397267+09:00"
+    },
     {
       "title": "【Amazonタイムセール祭り開催】メンズコスメのザス 人気商品が 25％OFF で販売 - アットプレス",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORUtyUlRNbUlHWG0zOXBZMnU0REpBRjE5djJpSHBzM3RZaklRVlBRcmFoVGtPMC14NV9fR3BIZ25GYUREREtscUthNWYtTDVURFlzcUEtZjVfWFdGREp1OUxOZURVUHZ0OVVBU3BfNGRkaWlWaHFfNzlwNjFobTVxZWpBeFRTNm1SM25IV2xGWEVWUFlHaXl6Qnh0T29sS0FnTGZ6LVh2MzNRWjM0OEdfaklJdw?oc=5",
@@ -891,15 +900,6 @@
       "discount_percent": 40.0,
       "price": null,
       "detected_at": "2026-11-17T14:36:34.287505+09:00"
-    },
-    {
-      "title": "なぜ「無印良品週間」セール続行？ 不正アクセス検知から発表まで4日、社長「反省はもちろんある」 - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GNzFtejZGYUxvUXkyT2E1UHh4WGRKY2ZlVnJ4OWFyWXJhMldZLWxuNFdLX1pCQ0xiZ1Z4azBiUnJTd21uRGhSVmJjV0pXbkpxYm9ZWlBRQWREbUx1RUZOUDhCQlNMMkw2RVgwZ1JZMk44QQ?oc=5",
-      "source": "無印良品週間 ニュース監視",
-      "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-13T12:57:08.830435+09:00"
     }
   ]
 }
