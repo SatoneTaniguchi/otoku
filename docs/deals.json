@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-20T11:43:40.397267+09:00",
+  "updated_at": "2026-12-22T13:44:41.233399+09:00",
   "deals": [
+    {
+      "title": "【最大3万ポイント還元】ノジマの歳末大感謝祭！ - 株式会社ノジマ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9adTZYYk0wLV9aNlQ0VVA5T2xGR3I1VF92TEdiLW9mTzJZRldvaVVucVA1ZTU4TDBRSUVNemhON2N3ejc1LWtxMFg1MVVhcjJFajg1UQ?oc=5",
+      "source": "ノジマ セール ニュース監視",
+      "category": "家電・通販",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-22T13:44:41.233399+09:00"
+    },
     {
       "title": "ディズニー・モバイル・オン・ソフトバンク、冬/春の新機種 「DM013SH」と「DM014SH」のオリジナルケースをもれなくプレゼントする 新プログラムや基本料金の割引キャンペーン「今なら割」を実施 - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CNE1kNUFBajBsbnpsN3laUWVUUjMtZHpCZGhfc3BkSWlqMHZIYXdZQ0RCTEZjdU8wMU9zQjgxYXE2emM0MkJhRk0wSVRpRnpMVXlSSkpZQjBheVhEOFJ2X3ptb255UWM4aGVF?oc=5",
@@ -889,15 +898,6 @@
       "source": "Impress Watch お得なセール情報まとめ",
       "category": "家電・通販",
       "discount_percent": 20.0,
-      "price": null,
-      "detected_at": "2026-11-17T14:36:34.287505+09:00"
-    },
-    {
-      "title": "ディズニーストアのブラックフライデーセール開催。ぬいぐるみキーチェーンなど最大40%OFF(40%割引)",
-      "url": "https://game.watch.impress.co.jp/docs/news/2156969.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 40.0,
       "price": null,
       "detected_at": "2026-11-17T14:36:34.287505+09:00"
     }
