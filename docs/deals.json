@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-23T12:55:43.373750+09:00",
+  "updated_at": "2026-12-24T12:59:15.839957+09:00",
   "deals": [
+    {
+      "title": "Qoo10、新規出店者向け無料セミナーを10/4に開催！参加者募集_メガ割分析“ファッション編”&新規ファンに頼らないCRM戦略 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hZ1duSWhSUy01dkxhM1dmekFrTlZnN3VsN0l5Mm5DMzFMMTctRzZlUW1EekoyaDBkM2hjNHlwSElTYWtWTl9CNXhOWFBoMnFGSWRvNnRoU0hKbVVLNktMd1Y5NTlDOU9YZE84?oc=5",
+      "source": "Qoo10メガ割 ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-24T12:59:15.839957+09:00"
+    },
     {
       "title": "楽天市場 お買い物マラソン開催！メンズコスメのザス、最大2,000円OFFクーポン使用できます！ - アットプレス",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWY0NU9NNTgyY3ZQb1ppaW9peG9pYVlfOTVkT1JIMDlKX2ZTUXhNdVIzWUhfbU1xSklFM1UxdVFKQUgyVTBoT044ZGFoLXA1UEY0QWF3c2NsQ3RlU0VDX0FFN3dTSE52ZDBKMlk1RTVveGZKVVZEZXRWdUI1MTBsTWNBNE5MTjdqeWJiSGtwSXZnNjk0V2tqZDg5Vk5QalZsalF3WEFmMllOUk1pUmUyQU04QWVHZw?oc=5",
@@ -886,15 +895,6 @@
     {
       "title": "ジェットスター、国内18路線・海外13路線すべてが対象のブラックフライデーセール。片道3696円から - トラベル Watch",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wMnlyZ2hIUnZFUmhjUHNpTm5xX0NuLVJRYU9yWm5PbG9CV3VaZnhlU0w3azV4RzQ5V0Y5cHRYeG9JbFNvbFJhcEdwTzhIX2FHSENfVUM3Si1sY0p4UF9GTHNYS2prOXRX?oc=5",
-      "source": "LCCセール ニュース監視",
-      "category": "旅行",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-18T13:59:37.161169+09:00"
-    },
-    {
-      "title": "ジェットスターが「ブラックフライデー」。全31路線でセール、12月～6月搭乗分 - タビリス",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tN0VoelFJUUFOUzFjLWVGNDdabmp4QUU2Q1JvLTBUclBWbnhrWFVpbXU1ZHJDdUF2c0g1Q2QwdkFqdWtGOWNqYmg3eGh1TW53Nnd4VFFPM0JiWWVXSUE?oc=5",
       "source": "LCCセール ニュース監視",
       "category": "旅行",
       "discount_percent": null,
