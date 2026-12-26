@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-25T12:45:18.001711+09:00",
+  "updated_at": "2026-12-26T12:43:19.454348+09:00",
   "deals": [
+    {
+      "title": "iPhone Airが21% OFF。Amazonタイムセール(21%割引)",
+      "url": "https://av.watch.impress.co.jp/docs/news/todayssales/2168124.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 21.0,
+      "price": null,
+      "detected_at": "2026-12-26T12:43:19.454348+09:00"
+    },
+    {
+      "title": "Peach年間搭乗者1000万人記念セール！国内・国際線 片道5,000円〜｜販売は12/28まで - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE44RUk2MDVDQlhUbVloLVdSQTRnSjZyU1ItT2FNX0tMeTBTQnprLW4xWDhtYlJSUGdZaVdr?oc=5",
+      "source": "LCCセール ニュース監視",
+      "category": "旅行",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-26T12:43:19.454348+09:00"
+    },
     {
       "title": "ユニクロ、「年末祭」を12月31日まで14日間開催――100商品以上が特価、LIVE STATIONやノベルティで店舗とECを連動 - ネットショップ担当者フォーラム",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03YkJxWmR6enVRVTN6cjNjaVhOSC00LUNZNUUzVkVYc1pfNy00ODFocmVfNUZDWVZYeGJRWDVWVDlDOU5yVV9VVjRrc18xZEZhZ2lDNnNxYXN5Y2Ez?oc=5",
@@ -879,24 +897,6 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBETDYwX19QWHpxLVFZRW05Q3dsS2J6X0VEMy11Y1NPMzVQcXlkaXhJcENrN3o0RnEzakZIRVdZa3lEUVNJWmN3RE9TbkhlQ3lkX3ZFd2dBLU12WGs5M0x3dQ?oc=5",
       "source": "ニトリ セール ニュース監視",
       "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-18T13:59:37.161169+09:00"
-    },
-    {
-      "title": "Qoo10メガ割最大71％OFF！ - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9udTNUT1FzUVo4NmpmdjNZbnI2UmFwZnhCc0lob3ctTEtCSGMzZTY1QkxIa20xejBnc2lHTWlza0pyZG1wMGJNaHl1SzB4LTJ1NEMxQnB1NEM5cmNPZy1sSWZNODlDSlF3?oc=5",
-      "source": "Qoo10メガ割 ニュース監視",
-      "category": "セール速報",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-18T13:59:37.161169+09:00"
-    },
-    {
-      "title": "【Qoo10メガ割】LIPS特別クーポンも！ 様々なコラボ企画を実施中 - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6QWZaWjJLaWtwM0IyNjJWb0F1S1NvOUtfUU1Pbm9SU1h2LXZVdFVZLXVHMTlxOE9UaW9DMXYtSEl0MWNfcFMzTkU2bUlMUWMzakc4dHhyUHRUQWIyYmlmSDlGMHJRVGFzd3djbURMcHZ1Zw?oc=5",
-      "source": "Qoo10メガ割 ニュース監視",
-      "category": "セール速報",
       "discount_percent": null,
       "price": null,
       "detected_at": "2026-11-18T13:59:37.161169+09:00"
