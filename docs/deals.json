@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-26T12:43:19.454348+09:00",
+  "updated_at": "2026-12-28T12:47:10.639583+09:00",
   "deals": [
+    {
+      "title": "Headwolfのタブレット3機種を楽天スーパーSALEで期間限定セールへ - Dellows News",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41NjB3ZkhpcFFEWTU3S3V4REdkcXRnOGRsTFBkQnVORk5aNU80MEphbjdVS1VyYUx2NWtyb0Vxdko2WnlvT3U0?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-28T12:47:10.639583+09:00"
+    },
     {
       "title": "iPhone Airが21% OFF。Amazonタイムセール(21%割引)",
       "url": "https://av.watch.impress.co.jp/docs/news/todayssales/2168124.html",
@@ -891,15 +900,6 @@
       "discount_percent": 50.0,
       "price": null,
       "detected_at": "2026-11-19T13:54:35.331689+09:00"
-    },
-    {
-      "title": "明石周辺のブラックフライデーセール店舗情報まとめ！イオン・イトーヨーカドー・ユニクロなども！ - 明石じゃーなる",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBETDYwX19QWHpxLVFZRW05Q3dsS2J6X0VEMy11Y1NPMzVQcXlkaXhJcENrN3o0RnEzakZIRVdZa3lEUVNJWmN3RE9TbkhlQ3lkX3ZFd2dBLU12WGs5M0x3dQ?oc=5",
-      "source": "ニトリ セール ニュース監視",
-      "category": "生活雑貨・家具",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-18T13:59:37.161169+09:00"
     }
   ]
 }
