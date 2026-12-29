@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-28T12:47:10.639583+09:00",
+  "updated_at": "2026-12-29T14:11:39.848943+09:00",
   "deals": [
+    {
+      "title": "楽天スーパーSALE開催中！KEIYOの車載エンタメグッズ＆デジタルバックミラーなどがお得に手に入るチャンス！6月10日（火）はポイントUP＋ラストスパートクーポンもご用意！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vcWhsbG9UaEZ2cmFiaGNvVmUybGNtT19VT1MwQTFxZEhaNzZBRDMxTVlfWWRVS2oxaXc1dnNtaDdlUlpEaHVkMGdKZ3c3ZkFRUU9HeUZpNkkxY0ZrVVQ1bTlsTDh6VE5uSnhz?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-29T14:11:39.848943+09:00"
+    },
+    {
+      "title": "【楽天市場】Areti（アレティ）2027年初売りセール開催！先着30名様限定、人気アイテムが50％OFFになるお年玉クーポンを配布 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fMnlwal9RcmJmbFZTNVY4aUwxT2F5NDlGRFlrWmhLY0g3VFNMbFhhYTBpQmFvMU1NcmJ0SndOdXV6VlhOMjJxdzU0TUpTdmt4YXNZRXJfRVdRaHdKRHdIM1JKeFI0UnVwS0E3QVlCZ0E3dw?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-29T14:11:39.848943+09:00"
+    },
+    {
+      "title": "テクニクス完全ワイヤレス「AZ100」が39% OFFの24218円に。Amazonタイムセール(39%割引)",
+      "url": "https://av.watch.impress.co.jp/docs/news/todayssales/2168628.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 39.0,
+      "price": null,
+      "detected_at": "2026-12-29T14:11:39.848943+09:00"
+    },
     {
       "title": "Headwolfのタブレット3機種を楽天スーパーSALEで期間限定セールへ - Dellows News",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41NjB3ZkhpcFFEWTU3S3V4REdkcXRnOGRsTFBkQnVORk5aNU80MEphbjdVS1VyYUx2NWtyb0Vxdko2WnlvT3U0?oc=5",
@@ -873,33 +900,6 @@
       "discount_percent": 30.0,
       "price": null,
       "detected_at": "2026-11-20T13:44:45.015596+09:00"
-    },
-    {
-      "title": "Qoo10限定！ニキビ跡ケアセラムから誕生したデイリーシートマスクを含むお得セットを発売【Qoo10メガ割注目商品】 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tdTRUalF6emtaZmI0OVpwZ19EMEt0ZUU4alF0b2Ntb1VnQl9xT3NlcGtHR1VZVWMxMlR4UFE0NUdWV3NQZF9KRVdFS09jdTl3TG96NUR0bnRpU0xFX0czT2dPdHgxQVlQ?oc=5",
-      "source": "Qoo10メガ割 ニュース監視",
-      "category": "セール速報",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-19T13:54:35.331689+09:00"
-    },
-    {
-      "title": "【Qoo10メガ割】韓国スキンケアブランド「starlike(スターライク)」からNMN配合の新ラインが登場！3種セットが約43％OFF＆日替わり特典も - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VYUgyWTA0eFNCVDI4Rk1DaGwyT3dDaHpROXFhcUlTcENKSEpvc2xjdzZ1ZGJtMnF2c1psY2NFeTJqQW1xSVItYk5ZR3lHNXlpN1dzVkZBUmlTS3o2ZGlodHNXZG1YRWpURXc?oc=5",
-      "source": "Qoo10メガ割 ニュース監視",
-      "category": "セール速報",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-19T13:54:35.331689+09:00"
-    },
-    {
-      "title": "最大50%OFF！ プライム1スタジオ「BLACK FRIDAY SALE」が11月19日より開催(50%割引)",
-      "url": "https://hobby.watch.impress.co.jp/docs/news/2157786.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 50.0,
-      "price": null,
-      "detected_at": "2026-11-19T13:54:35.331689+09:00"
     }
   ]
 }
