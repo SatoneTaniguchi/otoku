@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-29T14:11:39.848943+09:00",
+  "updated_at": "2026-12-30T13:00:32.112506+09:00",
   "deals": [
+    {
+      "title": "AUTO WORLDの【楽天スーパーSALE】楽天ランキング常連！当店も販売中★あの人気の商品が「期間限定★お得価格」で販売中！※当店はOTTOCASTの正規代理店です | 三金商事株式会社（MITSUKIN SHOJI Co., Ltd.）のプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tTk12Wmdmc0dvS0ROQnFqbUJCaXRzVWI3eWliM0FuVHZZLTNhenY2THAzNm9PeXptYXNrMUlIQ3RVX0JpWkttTng2eUYzcHp5Y0pUblpVRHJFRXk5Mk9nV1l2T3R4LTFDWXhF?oc=5",
+      "source": "楽天スーパーSALE ニュース監視",
+      "category": "セール速報",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-30T13:00:32.112506+09:00"
+    },
     {
       "title": "楽天スーパーSALE開催中！KEIYOの車載エンタメグッズ＆デジタルバックミラーなどがお得に手に入るチャンス！6月10日（火）はポイントUP＋ラストスパートクーポンもご用意！ - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vcWhsbG9UaEZ2cmFiaGNvVmUybGNtT19VT1MwQTFxZEhaNzZBRDMxTVlfWWRVS2oxaXc1dnNtaDdlUlpEaHVkMGdKZ3c3ZkFRUU9HeUZpNkkxY0ZrVVQ1bTlsTDh6VE5uSnhz?oc=5",
@@ -889,15 +898,6 @@
       "source": "Impress Watch お得なセール情報まとめ",
       "category": "家電・通販",
       "discount_percent": 50.0,
-      "price": null,
-      "detected_at": "2026-11-20T13:44:45.015596+09:00"
-    },
-    {
-      "title": "VITURE、最大30%オフのブラックフライデーセールを11月27日から開催(30%割引)",
-      "url": "https://game.watch.impress.co.jp/docs/news/2157657.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 30.0,
       "price": null,
       "detected_at": "2026-11-20T13:44:45.015596+09:00"
     }
