@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-30T13:00:32.112506+09:00",
+  "updated_at": "2026-12-31T13:11:42.848505+09:00",
   "deals": [
+    {
+      "title": "ANAにキュン、12月29日開催！ツアー最大15万円割引クーポン配布など8企画【毎月29日はANA感謝の日】 - トラベラーズナビ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41S1VSRFdyeEJnRXJFWGtDN1ZSQm01NWhGQ2dDU3J3UnBtWjBhcWV4SDZ5NW5KSG4yUHBYT21qdlE2bDlLMnFUUmZuUDV0RGRyZDBEUS1R?oc=5",
+      "source": "ANA/JAL セール ニュース監視",
+      "category": "旅行",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-31T13:11:42.848505+09:00"
+    },
+    {
+      "title": "ジェットスターの衝撃セール！運賃はラーメン1杯802円 - ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Tcnp2a2h4V0dQQXJfVDdhcWJGWWk3RF9YYzlCVDVtM05CQUJkMmRQdlRwLVB1Z3JBU1FGMFJlc3BhZGxZZnRNbTlRQ2JRMWs4R0pZ0gFYQVVfeXFMTWo2blBtUVFhbURMaVV4blR1VUl1SWRlNUQ3dnM3TGphZmZyc0VPWUxSQzQzQ2xlN3ZwekZCRVJJNVk2Q2tJZ1g0dW1iYm1LRWQ0QmJ5ZFEzcg?oc=5",
+      "source": "LCCセール ニュース監視",
+      "category": "旅行",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-31T13:11:42.848505+09:00"
+    },
+    {
+      "title": "楽天スーパーセールの「からくり」とは？ 半額は嘘と言われる理由を解説！ - アプリブ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3TVdTblhZRTMwbVlpWWFKYTJsQ2lVNkxFcVNuMWRxdGlNck85ZHQzYTV0MHV4VkctaEwxdkwxMTlfVGZtUlNkekYzeVBUeGc?oc=5",
+      "source": "楽天トラベル/じゃらん セール ニュース監視",
+      "category": "旅行",
+      "discount_percent": null,
+      "price": null,
+      "detected_at": "2026-12-31T13:11:42.848505+09:00"
+    },
     {
       "title": "AUTO WORLDの【楽天スーパーSALE】楽天ランキング常連！当店も販売中★あの人気の商品が「期間限定★お得価格」で販売中！※当店はOTTOCASTの正規代理店です | 三金商事株式会社（MITSUKIN SHOJI Co., Ltd.）のプレスリリース - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tTk12Wmdmc0dvS0ROQnFqbUJCaXRzVWI3eWliM0FuVHZZLTNhenY2THAzNm9PeXptYXNrMUlIQ3RVX0JpWkttTng2eUYzcHp5Y0pUblpVRHJFRXk5Mk9nV1l2T3R4LTFDWXhF?oc=5",
@@ -871,33 +898,6 @@
       "source": "Qoo10メガ割 ニュース監視",
       "category": "セール速報",
       "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-20T13:44:45.015596+09:00"
-    },
-    {
-      "title": "折りたたみスマホやSペン対応Galaxy TabなどGalaxy製品が最大20%オフ！楽天ブラックフライデー(20%割引)",
-      "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2157681.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 20.0,
-      "price": null,
-      "detected_at": "2026-11-20T13:44:45.015596+09:00"
-    },
-    {
-      "title": "「Ray-Ban Meta(Gen 2)」が25% OFFセール。公式ストアやAmazonなど(25%割引)",
-      "url": "https://av.watch.impress.co.jp/docs/news/todayssales/2158141.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 25.0,
-      "price": null,
-      "detected_at": "2026-11-20T13:44:45.015596+09:00"
-    },
-    {
-      "title": "ゲーミングモニターやゲームパッドなどGRAPHT製品が最大50%オフ！ブラックフライデーセールが27日から(50%割引)",
-      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2157997.html",
-      "source": "Impress Watch お得なセール情報まとめ",
-      "category": "家電・通販",
-      "discount_percent": 50.0,
       "price": null,
       "detected_at": "2026-11-20T13:44:45.015596+09:00"
     }
