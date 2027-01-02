@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-31T13:11:42.848505+09:00",
+  "updated_at": "2027-01-02T12:57:36.246118+09:00",
   "deals": [
+    {
+      "title": "Nothing、直販サイトの初売りで「Ear」40% OFF、Headphone (1)は29800円。福袋3種も(40%割引)",
+      "url": "https://av.watch.impress.co.jp/docs/news/2168837.html",
+      "source": "Impress Watch お得なセール情報まとめ",
+      "category": "家電・通販",
+      "discount_percent": 40.0,
+      "price": null,
+      "detected_at": "2027-01-02T12:57:36.246118+09:00"
+    },
     {
       "title": "ANAにキュン、12月29日開催！ツアー最大15万円割引クーポン配布など8企画【毎月29日はANA感謝の日】 - トラベラーズナビ",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41S1VSRFdyeEJnRXJFWGtDN1ZSQm01NWhGQ2dDU3J3UnBtWjBhcWV4SDZ5NW5KSG4yUHBYT21qdlE2bDlLMnFUUmZuUDV0RGRyZDBEUS1R?oc=5",
@@ -891,15 +900,6 @@
       "discount_percent": null,
       "price": null,
       "detected_at": "2026-11-21T13:39:56.477905+09:00"
-    },
-    {
-      "title": "韓国ファンデーション11年連続1位*¹「AGE20’S」、11月20日よりQoo10メガ割に参加！最大65％OFF！人 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3UVdfV1R6alF4MkVoUDJPYVlsYThJWXQwTlozU2MyRFExcnJVUTE5bk5fdnBHbVpMbFQ1R0FSbWpOT2dxQ0pOZ243TlZrMXhZQnFVekVqVnhNTnR6RkZCbXo2dG9pSmdLQnZiTjY0NGczSW1BSkNmRHloRQ?oc=5",
-      "source": "Qoo10メガ割 ニュース監視",
-      "category": "セール速報",
-      "discount_percent": null,
-      "price": null,
-      "detected_at": "2026-11-20T13:44:45.015596+09:00"
     }
   ]
 }
